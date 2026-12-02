@@ -20,7 +20,7 @@
 
 ## Ölçüt bazında bulgular
 
-> Ölçüt başlıkları seçilen sürümün resmi ölçüt belgesine göre doğrulanmalıdır.
+> Ölçüt başlıkları sürüm 3.0'a göredir. Alt ölçütler için `bilgi-bankasi/olcutler/<sürüm>/OLCUTLER.md` dosyasına bakın.
 
 Bulgu türleri: **Z** = Zayıflık, **K** = Kaygı, **G** = Gözlem, **U** = Uygun
 
@@ -35,7 +35,7 @@ Bulgu türleri: **Z** = Zayıflık, **K** = Kaygı, **G** = Gözlem, **U** = Uyg
 | 7 | Altyapı | | | |
 | 8 | Kurum Desteği ve Parasal Kaynaklar | | | |
 | 9 | Organizasyon ve Karar Alma Süreçleri | | | |
-| 10 | Programa Özgü Ölçütler | | | |
+| EK-1 | Disipline Özgü Eğitim Planı Konuları (Ölçüt 5.1) | | | |
 
 ## Eksik kanıtlar
 
