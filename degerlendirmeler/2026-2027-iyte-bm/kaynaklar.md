@@ -25,6 +25,7 @@ Gizlilik nedeniyle ("HİZMETE ÖZEL" raporlar, ÖDR) asıl dosyalar bu depoya y�
 ## 3. Çevrim içi veri odası
 
 - Fakülte Sanal Belge Odası (FBO) ve Bilgisayar Mühendisliği Sanal Bölüm Belge Odası (BBO), İYTE bulut sunucusunda (cloudmuh.iyte.edu.tr).
+- Ayrıntılı içerik ve ilk eksik kanıt sinyalleri: [belge-odasi-envanteri.md](belge-odasi-envanteri.md) (02.12.2026).
 - Bağlantılar ve şifreler: yerel `İYTE-SBO.docx` dosyasında.
 - Erişim yöntemi: tarayıcıda oturum.
 
