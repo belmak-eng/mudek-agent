@@ -73,12 +73,11 @@ Altı program klasörü var: Biyomühendislik (ara rapor), Malzeme Bilimi ve Mü
 - ÖDR v0'ın I4 ekindeki dizin ağacında 1.1, 1.5, 2.1, 3.1, 5.1–5.4, 6.1, 7.3–7.5, 8.1–8.4 ve 9 klasörleri **tanımlı ama boş**. Program bu alt ölçütleri ÖDR metniyle karşılamayı öngörmüş görünüyor. Belge odasında bu boş klasörler hiç görünmüyor.
 - I4'te bulunan **"0 - Ortak Derslerdeki Farkliliklar"** klasörü güncel BBO'da yok.
 - Dolu klasörlerin içeriği (1.2: 119 dosya, 1.3: 13 dosya, 2.2, 2.3, 3.2 vb.) I4 listesiyle örtüşüyor.
-- Güncel ÖDR (13,8 MB) henüz okunmadı. v0 ile fark olup olmadığı bilinmiyor.
+- Güncel ÖDR (13,8 MB, 369 sayfa) okundu: metni ÖDR v0 (25.06.2026) ile **birebir aynı**. Boyut farkı yalnızca PDF dosya yapısından kaynaklanıyor. Denetimde v0 metni esas alınabilir.
 
 ## 5. Bekleyen
 
 - MÇ-10 ve MÇ-11 ayrıntılı listesi.
-- BBO'daki güncel ÖDR'nin (13,8 MB) yerel v0 sürümü ile karşılaştırılması.
 
 ## 6. İlk eksik kanıt sinyalleri (denetim öncesi, kesin bulgu değildir)
 
