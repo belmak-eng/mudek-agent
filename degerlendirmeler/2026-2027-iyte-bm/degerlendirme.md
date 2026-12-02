@@ -10,7 +10,7 @@
 | Değerlendirme yılı | 2026-2027 |
 | Ölçüt sürümü | v3.0 |
 | Değerlendirme türü | Yeniden genel değerlendirme (program ÖDR sundu). Önceki: 2021-2022 genel (v2.2), 2023-2024 raporla ara (v2.2) |
-| Durum | Kaynak toplama (BBO ve FBO envanteri tamam) |
+| Durum | Ön tahmin tamam (PDR Form 3; dosya gizli olduğu için repoda değil, proje dosyalarında) |
 | Son güncelleme | 2026-12-02 |
 
 ## Değerlendirme takımı (PDR'den)
